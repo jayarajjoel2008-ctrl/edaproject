@@ -1,0 +1,54 @@
+EDA Report for: sample.csv
+================================================================================
+Shape: 10 rows, 6 columns
+
+Column names and data types:
+ID             int64
+Name             str
+Age            int64
+Salary         int64
+Department       str
+Performance      str
+
+First 5 rows:
+   ID     Name  Age  Salary   Department Performance
+0   1    Alice   28   75000  Engineering   Excellent
+1   2      Bob   34   82000    Marketing        Good
+2   3  Charlie   41  110000  Engineering   Excellent
+3   4    David   25   60000        Sales        Fair
+4   5      Eva   30   85000    Marketing   Excellent
+
+No missing values found.
+
+Numerical columns summary:
+             ID        Age         Salary
+count  10.00000  10.000000      10.000000
+mean    5.50000  32.900000   83700.000000
+std     3.02765   6.539623   19635.851565
+min     1.00000  25.000000   60000.000000
+25%     3.25000  28.250000   71250.000000
+50%     5.50000  31.000000   80000.000000
+75%     7.75000  37.000000   92500.000000
+max    10.00000  45.000000  120000.000000
+
+Categorical columns (top 5 values per column):
+
+Name:
+Name
+Alice      1
+Bob        1
+Charlie    1
+David      1
+Eva        1
+
+Department:
+Department
+Engineering    4
+Marketing      3
+Sales          3
+
+Performance:
+Performance
+Excellent    4
+Good         4
+Fair         2
